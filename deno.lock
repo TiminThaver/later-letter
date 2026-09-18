@@ -1,0 +1,31 @@
+{
+  "version": "5",
+  "remote": {
+    "https://esm.sh/@supabase/supabase-js@2.116.0": "a38014743786a06c7dbf095a99e9ef3b38c0ec16bff076fc7cd403991192b34e"
+  },
+  "workspace": {
+    "packageJson": {
+      "dependencies": [
+        "npm:@supabase/ssr@0.12.7",
+        "npm:@supabase/supabase-js@2.116.0",
+        "npm:@tailwindcss/postcss@4.3.3",
+        "npm:@types/node@22.20.3",
+        "npm:@types/react-dom@19.3.0",
+        "npm:@types/react@19.3.0",
+        "npm:date-fns-tz@3.2.0",
+        "npm:date-fns@4.4.0",
+        "npm:eslint-config-next@16.3.5",
+        "npm:eslint@9.39.1",
+        "npm:lucide-react@1.47.0",
+        "npm:next@16.3.5",
+        "npm:react-dom@19.3.0",
+        "npm:react@19.3.0",
+        "npm:resend@6.28.1",
+        "npm:tailwindcss@4.3.3",
+        "npm:typescript@6.0.3",
+        "npm:vitest@4.1.11",
+        "npm:zod@4.6.5"
+      ]
+    }
+  }
+}
